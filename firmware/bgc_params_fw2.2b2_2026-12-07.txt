@@ -1,0 +1,20 @@
+Lidar gimbal BGC (BGC3.0, CH9102 USB, Jetson #1) raw replies, 2026-12-07, read-only (no settings changed).
+Kept as a reference before any firmware upgrade. This is NOT a GUI settings file: also save settings to a file from the SimpleBGC GUI before upgrading.
+
+CMD_BOARD_INFO ('V', 86) reply, 18 bytes:
+  64 16 02 00 02 ff ff ff ff 00 00 00 00 00 00 00 00 01
+  -> byte1 0x16 = 22 (firmware 2.2), byte2 0x02 (b2): firmware 2.2b2, matches the GUI value noted on 2026-11-07.
+
+CMD_READ_PARAMS ('R', 82) reply, 94 bytes (same with request payload empty or 00):
+    0: 00 0a 0f 0c 78 00 0e 0a 19 0f 50 01 0e 0a 0a 05
+   16: 32 00 0e 00 00 d3 ff 2d 00 00 03 0a 00 a6 ff 5a
+   32: 00 00 03 0a 00 d3 ff 2d 00 00 03 0a 00 64 01 01
+   48: 00 00 00 00 0f 00 00 01 02 00 00 00 32 32 00 00
+   64: 00 fd 01 00 00 01 01 00 00 00 06 09 08 00 00 07
+   80: 01 02 00 00 00 00 00 00 00 00 00 00 00 00
+
+Finding: CMD_CONTROL ('C', 67, mode 2 angle) is ignored by this firmware (gimbal keeps holding level, no reboot, no error
+frame; tools/bgc_control_probe_2026-12-07.log). Basecam 8-bit release notes add the serial 'C' (camera control) command
+in 2.3b4/2.3b5, after 2.2b2. Latest 8-bit firmware is 2.40b8 (2.40b7 fixed a CMD_CONTROL SPEED_MODE bug).
+The 2.3b4+ upgrade resets all settings. After an upgrade the REALTIME_DATA layout may change: lidar_hw.py reads ANGLE at
+byte 38 (the 49-byte 2.2 layout), so re-check the readback offset before any aim test.

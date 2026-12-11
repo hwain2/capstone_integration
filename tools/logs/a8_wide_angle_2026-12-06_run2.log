@@ -1,0 +1,59 @@
+2026-12-06 Jetson #1, A8 lock mode, drone on the desk (not moved since run 1), tools/a8_wide_angle.py (second run: added 5/10/20 deg poses, skip-on-fail)
+video 1920x1080, calib fx 1108.1
+front: reported pan -0.03 tilt +0.00, 2631 features
+
+[pan right] chained from the front view
+   command   | reported chg  | video chg     | video - rep   | this step: rep -> video (ratio) | roll  inl   fit  | direct
+  (  +5, +0) |   +5.78  +0.00 |   +5.07  +0.01 |  -0.71  +0.01 |   +5.78 ->   +5.07 (0.878)        | -0.02  883 0.020 |   +5.07  +0.01
+  ( +10, +0) |  +10.57  +0.00 |   +9.25  +0.03 |  -1.32  +0.03 |   +4.80 ->   +4.18 (0.872)        | -0.02  685 0.019 |   +9.25  +0.03
+  ( +15, +0) |  +15.50  +0.00 |  +13.61  +0.03 |  -1.89  +0.03 |   +4.93 ->   +4.36 (0.884)        | -0.04  787 0.019 |  +13.61  +0.03
+  ( +20, +0) |  +20.53  +0.00 |  +18.06  +0.04 |  -2.47  +0.04 |   +5.02 ->   +4.45 (0.885)        | -0.06  839 0.020 |  +18.05  +0.04
+  ( +30, +0) |  +30.86  +0.00 |  +27.50  +0.05 |  -3.36  +0.05 |  +10.33 ->   +9.44 (0.914)        | -0.07  709 0.054 |  +27.46  +0.03
+  ( +45, +0) |  +45.71  +0.00 |  +41.65  +0.05 |  -4.06  +0.05 |  +14.85 ->  +14.15 (0.953)        | -0.18  722 0.041 |  +41.54  -0.02
+  ( +60, +0) |  +60.54  +0.00 |  +56.09  +0.11 |  -4.45  +0.11 |  +14.84 ->  +14.44 (0.973)        | -0.15  541 0.107 |  +55.85  -0.06
+  ( +75, +0) |  +74.96  +0.00 |  +70.63  +0.18 |  -4.33  +0.18 |  +14.42 ->  +14.55 (1.009)        | -0.06  634 0.077 |  +70.18  +0.20
+  ( +90, +0) |  +89.28  +0.00 |  +85.71  +0.10 |  -3.56  +0.10 |  +14.31 ->  +15.08 (1.054)        | -0.24  454 0.098 |       -
+  (+105, +0) | +103.38  +0.00 | +101.84  -0.07 |  -1.54  -0.07 |  +14.10 ->  +16.13 (1.143)        | -1.03  246 0.259 |       -
+  (+120, +0) | +118.60  +0.00 | +119.42  -0.45 |  +0.83  -0.45 |  +15.22 ->  +17.58 (1.155)        | -1.57  172 0.090 |       -
+  back at front: reported chg -1.44 +0.00 | video chg -0.55 -0.03 | video - rep +0.89 -0.03
+
+[pan left] chained from the front view
+   command   | reported chg  | video chg     | video - rep   | this step: rep -> video (ratio) | roll  inl   fit  | direct
+  (  -5, +0) |   -5.42  +0.00 |   -4.09  -0.02 |  +1.34  -0.02 |   -5.42 ->   -4.09 (0.753)        | +0.03  920 0.018 |   -4.09  -0.02
+  ( -10, +0) |  -10.32  +0.00 |   -8.57  -0.03 |  +1.75  -0.03 |   -4.90 ->   -4.48 (0.915)        | +0.05  883 0.017 |   -8.57  -0.02
+  ( -15, +0) |  -15.19  +0.00 |  -13.04  -0.03 |  +2.15  -0.03 |   -4.86 ->   -4.47 (0.919)        | +0.05  861 0.017 |  -13.03  -0.04
+  ( -20, +0) |  -20.14  +0.00 |  -17.68  -0.05 |  +2.46  -0.05 |   -4.95 ->   -4.64 (0.937)        | +0.06  839 0.019 |  -17.68  -0.05
+  ( -30, +0) |  -29.74  +0.00 |  -27.46  -0.08 |  +2.28  -0.08 |   -9.60 ->   -9.78 (1.019)        | +0.07  665 0.030 |  -27.46  -0.09
+  ( -45, +0) |  -43.48  +0.00 |  -42.49  -0.14 |  +0.99  -0.14 |  -13.74 ->  -15.03 (1.094)        | +0.09  373 0.028 |  -42.54  -0.15
+  ( -60, +0) |  -58.30  +0.00 |  -58.71  -0.18 |  -0.41  -0.18 |  -14.83 ->  -16.22 (1.094)        | +0.06  315 0.024 |  -58.82  -0.24
+  ( -75, +0) |  -73.96  +0.00 |  -75.05  -0.21 |  -1.09  -0.21 |  -15.66 ->  -16.34 (1.043)        | +0.03   90 0.039 |  -75.05  +0.00
+  ( -90, +0) |  -88.98  +0.00 | too few matches with the last good view -> skipped
+  (-105, +0) | -103.36  +0.00 | too few matches with the last good view -> chain stops
+  back at front: reported chg -4.87 +0.00 | video chg -4.19 -0.02 | video - rep +0.68 -0.02
+
+[tilt down] chained from the front view
+   command   | reported chg  | video chg     | video - rep   | this step: rep -> video (ratio) | roll  inl   fit  | direct
+  (  +0,+15) |   +0.85 +14.98 |   +0.75 +14.89 |  -0.10  -0.09 |  +14.98 ->  +14.89 (0.994)        | -0.16  678 0.027 |   +0.75 +14.89
+  (  +0,+30) |   +0.03 +29.99 |   -0.02 +29.81 |  -0.05  -0.18 |  +15.01 ->  +14.92 (0.994)        | -0.33  471 0.049 |   -0.01 +29.84
+  (  +0,+45) |   +0.04 +45.00 |   +0.02 +44.70 |  -0.02  -0.30 |  +15.01 ->  +14.89 (0.992)        | -0.50  394 0.023 |       -
+  (  +0,+60) |   +0.03 +60.00 |   +0.16 +59.63 |  +0.13  -0.37 |  +15.00 ->  +14.92 (0.995)        | -0.81  464 0.023 |       -
+  back at front: reported chg -0.38 +0.00 | video chg -0.35 +0.02 | video - rep +0.03 +0.02
+
+[summary] scale = video / reported (1.000 = A8 reports correctly)
+  pan right: up to 120 deg | scale 0.970 | error as is max  4.45 deg -> after x0.970 max 4.34 deg | video/command 0.965 | other axis max 0.45, roll max 1.57
+             step ratios: 0.878 0.872 0.884 0.885 0.914 0.953 0.973 1.009 1.054 1.143 1.155
+  pan left : up to  75 deg | scale 0.991 | error as is max  2.46 deg -> after x0.991 max 2.27 deg | video/command 0.972 | other axis max 0.21, roll max 0.09
+             step ratios: 0.753 0.915 0.919 0.937 1.019 1.094 1.094 1.043
+  tilt down: up to  60 deg | scale 0.994 | error as is max  0.37 deg -> after x0.994 max 0.01 deg | video/command 0.994 | other axis max 0.13, roll max 0.81
+             step ratios: 0.994 0.994 0.992 0.995
+  pan both sides: scale 0.975 -> max error after scaling 3.83 deg (with offset: scale 0.978, offset -0.54, max 4.02 deg)
+
+A8 back to front (lock mode). Nothing was saved.
+
+Comparison with run 1 (video - reported, interpolated at the same reported angle; run2 - run1)
+- right 18..61 deg: +0.33 .. +0.43;  right 76..120 deg: +0.80 .. +1.27 (run1 105-120 less reliable)
+- left -15..-73 deg: +0.50 .. +0.73
+- The shape repeats; run 2 sits ~0.5 deg higher on both sides -> mostly where the A8 landed at "front" for the
+  reference frame (front landing varies: video - rep at return to front +0.89, +0.68, +0.03 in run 2; +0.34, -0.19, -0.61 in run 1).
+- Repeatability: ~0.5 deg up to +-60, ~1 deg at 75..120. Error itself: up to ~5 deg. A table correction would cut it to ~1 deg.
+- Left beyond -75 not measurable here (both runs failed at -90).

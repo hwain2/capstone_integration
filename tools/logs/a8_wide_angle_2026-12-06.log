@@ -1,0 +1,49 @@
+2026-12-06 Jetson #1, A8 lock mode, drone on the desk, tools/a8_wide_angle.py (first run)
+video 1920x1080, calib fx 1108.1
+front: reported pan -0.95 tilt +0.00, 2518 features
+
+[pan right] chained from the front view
+   command   | reported chg  | video chg     | video - rep   | this step: rep -> video (ratio) | roll  inl   fit  | direct
+  ( +15, +0) |  +18.43  +0.00 |  +15.88  +0.03 |  -2.56  +0.03 |  +18.43 ->  +15.88 (0.861)        | -0.10  608 0.036 |  +15.88  +0.03
+  ( +30, +0) |  +32.18  +0.00 |  +28.33  +0.04 |  -3.85  +0.04 |  +13.75 ->  +12.45 (0.906)        | -0.14  527 0.059 |  +28.26  +0.01
+  ( +45, +0) |  +46.62  +0.00 |  +42.16  +0.04 |  -4.46  +0.04 |  +14.43 ->  +13.83 (0.958)        | -0.12  855 0.077 |  +41.93  -0.03
+  ( +60, +0) |  +61.27  +0.00 |  +56.42  +0.03 |  -4.85  +0.03 |  +14.66 ->  +14.26 (0.973)        | -0.39  677 0.096 |  +56.08  -0.11
+  ( +75, +0) |  +76.08  +0.00 |  +71.01  +0.00 |  -5.07  +0.00 |  +14.81 ->  +14.59 (0.985)        | -0.38 1063 0.059 |       -
+  ( +90, +0) |  +90.20  +0.00 |  +85.87  -0.22 |  -4.33  -0.22 |  +14.12 ->  +14.87 (1.053)        | -0.50  776 0.070 |       -
+  (+105, +0) | +104.32  +0.00 | +101.89  -0.62 |  -2.43  -0.62 |  +14.12 ->  +16.02 (1.135)        | -0.98  286 0.142 |       -
+  (+120, +0) | +119.53  +0.00 | +119.23  -1.34 |  -0.30  -1.34 |  +15.21 ->  +17.34 (1.140)        | -2.29  159 0.107 |       -
+  back at front: reported chg -0.68 +0.00 | video chg -0.34 -0.03 | video - rep +0.34 -0.03
+
+[pan left] chained from the front view
+   command   | reported chg  | video chg     | video - rep   | this step: rep -> video (ratio) | roll  inl   fit  | direct
+  ( -15, +0) |  -15.20  +0.00 |  -13.56  -0.05 |  +1.65  -0.05 |  -15.20 ->  -13.56 (0.892)        | +0.07  567 0.033 |  -13.56  -0.05
+  ( -30, +0) |  -28.91  +0.00 |  -27.18  -0.09 |  +1.73  -0.09 |  -13.70 ->  -13.63 (0.994)        | +0.09  517 0.040 |  -27.20  -0.08
+  ( -45, +0) |  -42.53  +0.00 |  -42.05  -0.13 |  +0.47  -0.13 |  -13.62 ->  -14.87 (1.092)        | +0.08  363 0.027 |  -42.06  -0.17
+  ( -60, +0) |  -57.23  +0.00 |  -58.27  -0.18 |  -1.04  -0.18 |  -14.70 ->  -16.21 (1.103)        | +0.07  248 0.023 |  -58.34  -0.22
+  ( -75, +0) |  -73.14  +0.00 |  -74.80  -0.16 |  -1.66  -0.16 |  -15.91 ->  -16.53 (1.039)        | -0.01  102 0.034 |  -74.79  +0.02
+  ( -90, +0) |  -88.08  +0.00 | too few matches with the previous view -> chain stops
+  back at front: reported chg -1.86 +0.00 | video chg -2.05 -0.01 | video - rep -0.19 -0.01
+
+[tilt down] chained from the front view
+   command   | reported chg  | video chg     | video - rep   | this step: rep -> video (ratio) | roll  inl   fit  | direct
+  (  +0,+15) |   +1.57 +14.97 |   +0.90 +14.89 |  -0.67  -0.08 |  +14.97 ->  +14.89 (0.995)        | -0.15  715 0.029 |   +0.90 +14.89
+  (  +0,+30) |   +0.99 +29.96 |   +0.39 +29.78 |  -0.60  -0.18 |  +14.99 ->  +14.89 (0.993)        | -0.26  503 0.054 |   +0.42 +29.83
+  (  +0,+45) |   +1.04 +44.99 |   +0.42 +44.68 |  -0.62  -0.31 |  +15.03 ->  +14.89 (0.991)        | -0.45  492 0.019 |       -
+  (  +0,+60) |   +0.95 +59.99 |   +0.46 +59.61 |  -0.49  -0.38 |  +15.00 ->  +14.94 (0.996)        | -0.74  597 0.023 |       -
+  back at front: reported chg +0.84 +0.00 | video chg +0.24 +0.02 | video - rep -0.61 +0.02
+
+[summary] scale = video / reported (1.000 = A8 reports correctly)
+  pan right: up to 120 deg | scale 0.962 | error as is max  5.07 deg -> after x0.962 max 4.19 deg | video/command 0.968 | other axis max 1.34, roll max 2.29
+             step ratios: 0.861 0.906 0.958 0.973 0.985 1.053 1.135 1.140
+  pan left : up to  75 deg | scale 1.007 | error as is max  1.73 deg -> after x1.007 max 1.94 deg | video/command 0.971 | other axis max 0.18, roll max 0.09
+             step ratios: 0.892 0.994 1.092 1.103 1.039
+  tilt down: up to  60 deg | scale 0.994 | error as is max  0.38 deg -> after x0.994 max 0.03 deg | video/command 0.993 | other axis max 0.67, roll max 0.74
+             step ratios: 0.995 0.993 0.991 0.996
+  pan both sides: scale 0.971 -> max error after scaling 3.75 deg (with offset: scale 0.980, offset -1.55, max 3.61 deg)
+
+A8 back to front (lock mode). Nothing was saved.
+
+Notes
+- Right 105..120: few matches and roll/tilt drift up to 2.3 deg -> less reliable. Left -90: chain stopped (too few matches).
+- Pan error is angle dependent, NOT a constant scale. A x0.875 scale would be wrong at large pans (e.g. reported 119.5 -> 104.6, ~15 deg off).
+- roi_scan.plan_scan azimuth window is at least +-5 deg (min_deg_az=10).

@@ -1,0 +1,68 @@
+2026-12-06 Jetson #1, A8 lock mode, pan correction table ON, drone ROTATED on the desk (user turned it until the
+front view was textured: 4000 features). tools/a8_wide_angle.py (fourth run). Nothing saved.
+
+video 1920x1080, calib fx 1108.1
+front: reported pan -0.84 (raw A8 -1.01) tilt +0.00, 4000 features | pan correction table ON
+
+[pan right] chained from the front view
+   command   | reported chg  | video chg     | video - rep   | this step: rep -> video (ratio) | roll  inl   fit  | direct         | video - raw A8 pan
+  (  +5, +0) |   +6.98  +0.00 |   +7.28  +0.01 |  +0.30  +0.01 |   +6.98 ->   +7.28 (1.043)        | -0.04 1077 0.028 |   +7.28  +0.01 |  -0.96
+  ( +10, +0) |  +11.49  +0.00 |  +11.81  -0.00 |  +0.32  -0.00 |   +4.51 ->   +4.53 (1.005)        | -0.19 1441 0.060 |  +11.79  +0.02 |  -1.55
+  ( +15, +0) |  +16.49  +0.00 |  +16.86  -0.04 |  +0.37  -0.04 |   +5.00 ->   +5.05 (1.009)        | -0.33 1262 0.042 |  +16.80  +0.02 |  -2.17
+  ( +20, +0) |  +21.51  +0.00 |  +21.97  -0.05 |  +0.46  -0.05 |   +5.01 ->   +5.10 (1.018)        | -0.32 1230 0.024 |  +21.92  +0.02 |  -2.63
+  ( +30, +0) |  +31.81  +0.00 |  +32.25  -0.10 |  +0.44  -0.10 |  +10.30 ->  +10.28 (0.998)        | -0.38  811 0.030 |  +32.15  +0.00 |  -3.40
+  ( +45, +0) |  +46.55  +0.00 |  +47.33  -0.27 |  +0.78  -0.27 |  +14.74 ->  +15.08 (1.023)        | -0.61  246 0.109 |  +47.15  +0.10 |  -3.68
+  ( +60, +0) |  +61.33  +0.00 |  +62.69  -0.41 |  +1.36  -0.41 |  +14.78 ->  +15.36 (1.039)        | -0.77  139 0.089 |       - |  -3.40
+  ( +75, +0) |  +76.00  +0.00 |  +78.00  -0.62 |  +2.00  -0.62 |  +14.66 ->  +15.30 (1.044)        | -1.08   94 0.055 |       - |  -2.52
+  ( +90, +0) |  +90.28  +0.00 |  +92.92  -0.83 |  +2.64  -0.83 |  +14.28 ->  +14.92 (1.045)        | -0.98   43 0.084 |       - |  -0.91
+  (+105, +0) | +104.55  +0.00 | +109.14  -1.36 |  +4.58  -1.36 |  +14.27 ->  +16.22 (1.136)        | -2.06   20 0.413 |       - |  +2.76
+  (+120, +0) | +119.56  +0.00 | +124.90  -1.89 |  +5.34  -1.89 |  +15.00 ->  +15.76 (1.050)        | -1.18   22 0.205 |       - |  +5.48
+  back at front: reported chg -2.22 +0.00 | video chg -2.09 -0.01 | video - rep +0.13 -0.01 | video - raw A8 pan +0.57
+
+[pan left] chained from the front view
+   command   | reported chg  | video chg     | video - rep   | this step: rep -> video (ratio) | roll  inl   fit  | direct         | video - raw A8 pan
+  (  -5, +0) |   -4.42  +0.00 |   -4.39  -0.00 |  +0.03  -0.00 |   -4.42 ->   -4.39 (0.993)        | +0.01 1307 0.023 |   -4.39  -0.00 |  +0.87
+  ( -10, +0) |   -9.71  +0.00 |   -9.91  -0.02 |  -0.20  -0.02 |   -5.29 ->   -5.52 (1.044)        | +0.03 1266 0.022 |   -9.93  -0.03 |  +1.35
+  ( -15, +0) |  -14.47  +0.00 |  -14.77  -0.03 |  -0.30  -0.03 |   -4.75 ->   -4.86 (1.022)        | +0.05 1093 0.020 |  -14.79  -0.05 |  +1.64
+  ( -20, +0) |  -19.32  +0.00 |  -19.61  -0.05 |  -0.28  -0.05 |   -4.86 ->   -4.84 (0.995)        | +0.07 1265 0.023 |  -19.65  -0.07 |  +1.76
+  ( -30, +0) |  -28.96  +0.00 |  -29.32  -0.07 |  -0.36  -0.07 |   -9.63 ->   -9.71 (1.008)        | +0.09  916 0.037 |  -29.40  -0.15 |  +1.34
+  ( -45, +0) |  -42.74  +0.00 |  -43.49  -0.11 |  -0.75  -0.11 |  -13.79 ->  -14.17 (1.028)        | +0.10  716 0.026 |  -43.48  -0.18 |  -0.16
+  ( -60, +0) |  -57.69  +0.00 |  -58.61  -0.17 |  -0.93  -0.17 |  -14.94 ->  -15.12 (1.012)        | +0.12  562 0.020 |  -58.44  -0.25 |  -1.62
+  ( -75, +0) |  -73.50  +0.00 |  -74.45  -0.23 |  -0.95  -0.23 |  -15.81 ->  -15.84 (1.002)        | +0.09  623 0.018 |       - |  -2.41
+  ( -90, +0) |  -88.36  +0.00 |  -90.05  -0.27 |  -1.69  -0.27 |  -14.86 ->  -15.59 (1.050)        | +0.05  537 0.016 |       - |  -3.23
+  (-105, +0) | -102.80  +0.00 | -105.93  -0.31 |  -3.13  -0.31 |  -14.44 ->  -15.88 (1.100)        | +0.06  330 0.021 |       - |  -4.67
+  (-120, +0) | -118.05  +0.00 | -122.36  -0.36 |  -4.31  -0.36 |  -15.26 ->  -16.43 (1.077)        | +0.09  419 0.033 |       - |  -5.85
+  back at front: reported chg -2.62 +0.00 | video chg -3.00 -0.01 | video - rep -0.38 -0.01 | video - raw A8 pan +0.14
+
+[tilt down] chained from the front view
+   command   | reported chg  | video chg     | video - rep   | this step: rep -> video (ratio) | roll  inl   fit  | direct         | video - raw A8 pan
+  (  +0,+15) |   +1.65 +14.90 |   +1.40 +15.07 |  -0.24  +0.17 |  +14.90 ->  +15.07 (1.012)        | -0.15  809 0.032 |   +1.40 +15.07 |  -0.57
+  (  +0,+30) |   +0.84 +29.90 |   +0.35 +30.35 |  -0.48  +0.45 |  +15.00 ->  +15.27 (1.018)        | +0.01  447 0.143 |   +0.27 +30.29 |  -0.65
+  (  +0,+45) |   +0.88 +44.90 |   +0.53 +46.30 |  -0.36  +1.39 |  +15.00 ->  +15.95 (1.063)        | -0.39   68 0.211 |       - |  -0.53
+  (  +0,+60) |   +0.89 +59.91 |   +0.92 +62.72 |  +0.03  +2.81 |  +15.00 ->  +16.42 (1.095)        | -1.29   32 0.104 |       - |  -0.15
+  back at front: reported chg +0.54 +0.00 | video chg +0.22 +0.03 | video - rep -0.33 +0.03 | video - raw A8 pan -0.43
+
+[summary] scale = video / reported (1.000 = A8 reports correctly)
+  pan right: up to 120 deg | scale 1.035 | error as is max  5.34 deg -> after x1.035 max 1.11 deg | video/command 1.042 | other axis max 1.89, roll max 2.06
+             step ratios: 1.043 1.005 1.009 1.018 0.998 1.023 1.039 1.044 1.045 1.136 1.050
+             pan error, video - pan used by the code: max 5.34, rms 2.41   | video - raw A8 pan: max 5.48, rms 2.96
+  pan left : up to 120 deg | scale 1.026 | error as is max  4.31 deg -> after x1.026 max 1.23 deg | video/command 1.003 | other axis max 0.36, roll max 0.12
+             step ratios: 0.993 1.044 1.022 0.995 1.008 1.028 1.012 1.002 1.050 1.100 1.077
+             pan error, video - pan used by the code: max 4.31, rms 1.76   | video - raw A8 pan: max 5.85, rms 2.78
+  tilt down: up to  60 deg | scale 1.037 | error as is max  2.81 deg -> after x1.037 max 0.65 deg | video/command 1.035 | other axis max 0.48, roll max 1.29
+             step ratios: 1.012 1.018 1.063 1.095
+  pan both sides: scale 1.031 -> max error after scaling 1.65 deg (with offset: scale 1.031, offset +0.22, max 1.44 deg)
+
+A8 back to front (lock mode). Nothing was saved.
+
+Interpretation
+- Near the front (+-30 deg) the RAW A8 error repeats the pattern of runs 1-3 in this new drone orientation
+  (raw -0.96/-1.55/-2.17/-2.63 at +5..+20 vs run2 -0.71/-1.32/-1.89/-2.47) -> the error belongs to the A8, not the room.
+  With the table, error there <= 0.46 deg.
+- Beyond +-45 deg this run reads MORE rotation than runs 1-3 in both directions (raw error vs run2 at same angle:
+  right +0.4..+1.8, left -1.2..-1.3) and tilt reads 1.035-1.095 per step although tilt was 0.992-0.995 in all of runs 1-3.
+  Most likely cause: the scene is close in this orientation (desk surface when looking down 45-60 deg, objects on the
+  desk to the sides) and the A8 lens is off its rotation axes, so near objects shift more than a pure rotation
+  (parallax) -> measured rotation inflated by a few %. Right 75-120 also had few matches (20-94).
+- So this run confirms the table near the front but cannot be used to check or extend it beyond +-45 deg
+  (incl. the first left -90..-120 values). Table left unchanged.

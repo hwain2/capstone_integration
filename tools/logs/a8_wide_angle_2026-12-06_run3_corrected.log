@@ -1,0 +1,61 @@
+2026-12-06 Jetson #1, A8 lock mode, drone on the desk (not moved), tools/a8_wide_angle.py (third run)
+AFTER applying proposed_pan/siyi_gimbal.py (pan correction table ON). This run was NOT used to build the table.
+"video - rep" = error of the pan the flight code now uses; "video - raw A8 pan" = error without the table.
+
+video 1920x1080, calib fx 1108.1
+front: reported pan +0.40 (raw A8 +0.47) tilt +0.00, 3122 features | pan correction table ON
+
+[pan right] chained from the front view
+   command   | reported chg  | video chg     | video - rep   | this step: rep -> video (ratio) | roll  inl   fit  | direct         | video - raw A8 pan
+  (  +5, +0) |   +5.21  +0.00 |   +5.31  +0.02 |  +0.10  +0.02 |   +5.21 ->   +5.31 (1.019)        | -0.02  900 0.020 |   +5.31  +0.02 |  -0.84
+  ( +10, +0) |  +10.12  +0.00 |  +10.17  +0.03 |  +0.05  +0.03 |   +4.91 ->   +4.86 (0.991)        | -0.04  921 0.020 |  +10.17  +0.03 |  -1.56
+  ( +15, +0) |  +15.19  +0.00 |  +15.29  +0.04 |  +0.10  +0.04 |   +5.08 ->   +5.12 (1.009)        | -0.08  819 0.027 |  +15.29  +0.03 |  -2.19
+  ( +20, +0) |  +20.12  +0.00 |  +20.20  +0.04 |  +0.09  +0.04 |   +4.92 ->   +4.91 (0.998)        | -0.12  405 0.025 |  +20.20  +0.02 |  -2.74
+  ( +30, +0) |  +30.32  +0.00 |  +30.34  +0.03 |  +0.02  +0.03 |  +10.20 ->  +10.14 (0.994)        | -0.19  342 0.026 |  +30.32  -0.01 |  -3.56
+  ( +45, +0) |  +45.26  +0.00 |  +45.18  +0.01 |  -0.07  +0.01 |  +14.94 ->  +14.84 (0.994)        | -0.26  248 0.024 |  +45.13  -0.05 |  -4.29
+  ( +60, +0) |  +59.85  +0.00 |  +59.70  -0.03 |  -0.15  -0.03 |  +14.59 ->  +14.51 (0.995)        | -0.29  246 0.014 |  +59.59  -0.14 |  -4.67
+  ( +75, +0) |  +74.37  +0.00 |  +74.11  -0.08 |  -0.26  -0.08 |  +14.52 ->  +14.41 (0.993)        | -0.29  229 0.013 |       - |  -4.56
+  ( +90, +0) |  +88.67  +0.00 |  +88.21  -0.11 |  -0.46  -0.11 |  +14.30 ->  +14.10 (0.986)        | -0.23  218 0.025 |       - |  -3.81
+  (+105, +0) | +103.12  +0.00 | +102.72  -0.31 |  -0.40  -0.31 |  +14.45 ->  +14.52 (1.005)        | -0.92  304 0.292 |       - |  -2.00
+  (+120, +0) | +118.09  +0.00 | +117.66  -0.68 |  -0.43  -0.68 |  +14.96 ->  +14.93 (0.998)        | -1.59  184 0.147 |       - |  -0.07
+  back at front: reported chg -2.03 +0.00 | video chg -1.50 -0.04 | video - rep +0.53 -0.04 | video - raw A8 pan +0.93
+
+[pan left] chained from the front view
+   command   | reported chg  | video chg     | video - rep   | this step: rep -> video (ratio) | roll  inl   fit  | direct         | video - raw A8 pan
+  (  -5, +0) |   -5.91  +0.00 |   -5.66  -0.02 |  +0.25  -0.02 |   -5.91 ->   -5.66 (0.958)        | +0.03  991 0.022 |   -5.66  -0.02 |  +1.37
+  ( -10, +0) |  -10.80  +0.00 |  -10.68  -0.03 |  +0.12  -0.03 |   -4.88 ->   -5.01 (1.027)        | +0.05 1101 0.019 |  -10.68  -0.03 |  +1.90
+  ( -15, +0) |  -15.68  +0.00 |  -15.56  -0.05 |  +0.13  -0.05 |   -4.89 ->   -4.88 (0.999)        | +0.06  992 0.020 |  -15.56  -0.05 |  +2.31
+  ( -20, +0) |  -20.57  +0.00 |  -20.36  -0.06 |  +0.21  -0.06 |   -4.88 ->   -4.80 (0.983)        | +0.06 1087 0.018 |  -20.36  -0.06 |  +2.49
+  ( -30, +0) |  -29.93  +0.00 |  -29.73  -0.09 |  +0.20  -0.09 |   -9.36 ->   -9.37 (1.001)        | +0.06  694 0.024 |  -29.74  -0.09 |  +2.16
+  ( -45, +0) |  -43.79  +0.00 |  -43.68  -0.14 |  +0.11  -0.14 |  -13.86 ->  -13.95 (1.006)        | +0.05  417 0.022 |  -43.75  -0.15 |  +0.95
+  ( -60, +0) |  -58.75  +0.00 |  -58.66  -0.18 |  +0.09  -0.18 |  -14.96 ->  -14.98 (1.001)        | +0.05  287 0.023 |  -58.74  -0.28 |  -0.35
+  ( -75, +0) |  -74.60  +0.00 |  -74.42  -0.18 |  +0.17  -0.18 |  -15.85 ->  -15.77 (0.995)        | -0.01  123 0.034 |  -74.41  -0.01 |  -1.03
+  ( -90, +0) |  -89.57  +0.00 | too few matches with the last good view -> skipped
+  (-105, +0) | -103.83  +0.00 | too few matches with the last good view -> chain stops
+  back at front: reported chg -4.27 +0.00 | video chg -4.56 -0.03 | video - rep -0.29 -0.03 | video - raw A8 pan +0.56
+
+[tilt down] chained from the front view
+   command   | reported chg  | video chg     | video - rep   | this step: rep -> video (ratio) | roll  inl   fit  | direct         | video - raw A8 pan
+  (  +0,+15) |   +0.29 +14.97 |   +0.23 +14.88 |  -0.06  -0.09 |  +14.97 ->  +14.88 (0.994)        | -0.11  758 0.026 |   +0.23 +14.88 |  -0.12
+  (  +0,+30) |   -0.44 +29.98 |   -0.68 +29.81 |  -0.24  -0.16 |  +15.01 ->  +14.93 (0.995)        | -0.25  486 0.039 |   -0.64 +29.83 |  -0.16
+  (  +0,+45) |   -0.38 +44.99 |   -0.52 +44.70 |  -0.14  -0.29 |  +15.02 ->  +14.89 (0.992)        | -0.40  289 0.021 |       - |  -0.07
+  (  +0,+60) |   -0.37 +60.00 |   -0.44 +59.63 |  -0.07  -0.36 |  +15.00 ->  +14.93 (0.995)        | -0.70  456 0.029 |       - |  -0.00
+  back at front: reported chg -0.66 +0.00 | video chg -0.81 +0.01 | video - rep -0.15 +0.01 | video - raw A8 pan -0.02
+
+[summary] scale = video / reported (1.000 = A8 reports correctly)
+  pan right: up to 120 deg | scale 0.996 | error as is max  0.46 deg -> after x0.996 max 0.16 deg | video/command 0.984 | other axis max 0.68, roll max 1.59
+             step ratios: 1.019 0.991 1.009 0.998 0.994 0.994 0.995 0.993 0.986 1.005 0.998
+             pan error, video - pan used by the code: max 0.46, rms 0.25   | video - raw A8 pan: max 4.67, rms 3.13
+  pan left : up to  75 deg | scale 0.997 | error as is max  0.25 deg -> after x0.997 max 0.23 deg | video/command 0.987 | other axis max 0.18, roll max 0.06
+             step ratios: 0.958 1.027 0.999 0.983 1.001 1.006 1.001 0.995
+             pan error, video - pan used by the code: max 0.25, rms 0.17   | video - raw A8 pan: max 2.49, rms 1.73
+  tilt down: up to  60 deg | scale 0.994 | error as is max  0.36 deg -> after x0.994 max 0.02 deg | video/command 0.994 | other axis max 0.24, roll max 0.70
+             step ratios: 0.994 0.995 0.992 0.995
+  pan both sides: scale 0.997 -> max error after scaling 0.23 deg (with offset: scale 0.996, offset +0.05, max 0.19 deg)
+
+A8 back to front (lock mode). Nothing was saved.
+
+Notes
+- With the table: pan error max 0.46 deg (right), 0.25 deg (left), rms 0.17-0.25 deg. Without (raw): max 4.67 / 2.49 deg.
+- Return-to-front landing still varies (video - rep +0.53, -0.29, -0.15): hysteresis the table cannot fix.
+- Left past -75 still not measurable at this desk (-90 too few matches).
