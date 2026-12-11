@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion",
+    "type": "script",
+    "author": "",
+    "description": {
+        "": "S500 기본 드론 더미 모델 (Holybro S500 V2 + Pixhawk 6C + M10 GPS)"
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}

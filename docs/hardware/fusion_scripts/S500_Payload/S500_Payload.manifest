@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion",
+    "type": "script",
+    "author": "",
+    "description": {
+        "": "S500 탑재물 더미 + 시야(FOV) 배치 (S500_Base 먼저 실행)"
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}

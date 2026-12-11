@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion",
+    "type": "script",
+    "author": "",
+    "description": {
+        "": "S500 배터리 받침 (봉 사이 레일 + 벨크로 스트랩 + 위치 블록), PETG 출력용"
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}

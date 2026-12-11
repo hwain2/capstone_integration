@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion",
+    "type": "script",
+    "author": "",
+    "description": {
+        "": "S500 최종 검증 (간섭, 시야 스윕, 질량/CG, 여유 치수) + 출력 방향 STL, STEP, 최종 화면"
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}

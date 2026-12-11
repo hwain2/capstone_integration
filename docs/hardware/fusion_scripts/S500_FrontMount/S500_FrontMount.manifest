@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion",
+    "type": "script",
+    "author": "",
+    "description": {
+        "": "S500 앞쪽 듀얼 마운트 (A8 mini + 라이다 짐벌), PETG 출력용"
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}

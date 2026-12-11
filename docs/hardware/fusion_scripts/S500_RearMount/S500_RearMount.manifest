@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion",
+    "type": "script",
+    "author": "",
+    "description": {
+        "": "S500 뒤쪽 마운트 (광통신 짐벌 GIMB-2T), PETG 출력용"
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}
