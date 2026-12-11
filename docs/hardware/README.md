@@ -6,7 +6,7 @@ Holybro S500 V2 기체에 SIYI A8 mini, TF02-Pro(GIMB-2T), 광통신 GIMB-2T, �
 |---|---|
 | `stl/` | 출력용 STL 17개 (부품당 1개)와 `00_출력목록.txt`(출력 방향, 후가공 메모) |
 | `step/` | 부품별 STEP과 전체 조립 STEP |
-| `fusion/` | Fusion 360 전체 어셈블리(f3d, 약 31 MB) |
+| [fusion/](fusion/) | [분할 파일 복원 방법](fusion/README.md) ·  Fusion 360 전체 어셈블리(f3d, 약 31 MB) |
 | `images/` | 설계 검토용 렌더 그림 |
 | `manual/` | 조립 설명서(`S500_조립설명서.html`, 단일 파일) 및 `README_조립순서.md` |
 | `bom/` | 부품표·무게·검증 (xlsx) |
